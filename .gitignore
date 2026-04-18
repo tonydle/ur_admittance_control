@@ -1,0 +1,30 @@
+# ROS 2 build directories
+install/
+build/
+log/
+
+# Colcon & Cmake artifacts
+.colcon/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python-specific (for rclpy nodes)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.tox/
+dist/
+build/
+*.egg-info/
+
+# Editor/IDE specific (Optional)
+.vscode/
+.idea/
+.project
+.cproject
+*~
+*.swp
