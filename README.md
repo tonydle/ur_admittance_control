@@ -42,11 +42,7 @@ The 4 main terminals are:
 ### 1. Start the UR driver in fake hardware mode
 
 ```bash
-ros2 launch ur_robot_driver ur_control.launch.py \
-  ur_type:=ur3e \
-  robot_ip:=yyy.yyy.yyy.yyy \
-  use_fake_hardware:=true \
-  launch_rviz:=false
+ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3e robot_ip:=yyy.yyy.yyy.yyy use_fake_hardware:=true launch_rviz:=false
 ```
 
 ### 2. Start MoveIt
@@ -66,9 +62,7 @@ Use MoveIt in RViz to move the robot to a good starting pose for the demo before
 Command:
 
 ```bash
-ros2 control switch_controllers \
-  --deactivate scaled_joint_trajectory_controller \
-  --activate forward_position_controller
+ros2 control switch_controllers --deactivate scaled_joint_trajectory_controller --activate forward_position_controller
 ```
 
 ### 5. Start Servo
